@@ -15,6 +15,10 @@ vim.pack.add({
   { src = "https://github.com/ThePrimeagen/harpoon", version = "harpoon2" },
   "https://github.com/nvim-lua/plenary.nvim", -- harpoon dependency
 })
+
+vim.cmd.colorscheme("catppuccin-mocha")
+vim.api.nvim_set_hl(0, "Normal", { bg = "none" })
+
 require("oil").setup({ view_options = { show_hidden = true } })
 require("fzf-lua").setup({})
 local harpoon = require("harpoon")
